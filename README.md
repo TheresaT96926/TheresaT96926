@@ -1,16 +1,16 @@
-## Hi there 👋
+# Morning, I'm TheresaT96926 📚
 
-<!--
-**TheresaT96926/TheresaT96926** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · Optimizing for simplicity
 
-Here are some ideas to get you started:
+> Yo! Self-taught developer — manga — JavaScript & React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📍 Based in Princeton, NJ, USA
+- 🗣️ Conversational Malay
+- 🌱 Learning Hebrew and Vietnamese
+- ⚡ Big on sci-fi novels
+- Loves jazz
+- Weekends are for side projects and long walks
+- 🧪 Exploring open source
+- 📍 Around Princeton, NJ, USA
+
+_Feel free to reach out if something here resonates._
